@@ -1,0 +1,35 @@
+[
+  {
+    "id": "m1",
+    "image": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=600&auto=format&fit=crop",
+    "title": "Professional Headshot",
+    "prompt": "Clean, professional studio lighting headshot, neutral background, sharp focus, confidence.",
+    "pricing": [
+      { "quality": "4k", "price": 6 },
+      { "quality": "2k", "price": 4 },
+      { "quality": "hd", "price": 1 }
+    ]
+  },
+  {
+    "id": "m2",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=600&auto=format&fit=crop",
+    "title": "Minimalist Line Art",
+    "prompt": "Artistic minimalist line art style portrait, black ink on white background, abstract features.",
+    "pricing": [
+      { "quality": "4k", "price": 6 },
+      { "quality": "2k", "price": 4 },
+      { "quality": "hd", "price": 1 }
+    ]
+  },
+  {
+    "id": "m3",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=600&auto=format&fit=crop",
+    "title": "Royal Oil Painting",
+    "prompt": "Renaissance style oil painting, regal attire, dramatic chioscuro lighting, textured canvas effect.",
+    "pricing": [
+      { "quality": "4k", "price": 6 },
+      { "quality": "2k", "price": 4 },
+      { "quality": "hd", "price": 1 }
+    ]
+  }
+]
